@@ -1,0 +1,80 @@
+[18:48:54][PluginLoader][WARNING] Plugins directory not found.
+[18:48:54][ProcessManager][WARNING] Failed to read PIDs: pid-list.txt (Syst�m nem��e nal�zt uveden� soubor)
+[18:48:54][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[18:48:54][NATTCore][INFO] Working directory path: G:\site\hotovo\email-sender-reseni\email-sender-main
+[18:48:54][NATTCore][INFO] Start loading of the configuration file ...
+[18:48:55][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads)
+[18:48:55][NATTCore][INFO] Configuration loading done
+[18:48:55][NATTCore][INFO] Start building test structure according to the configuration ...
+[18:48:55][NATTCore][INFO] Test structure ...
+[18:48:55][NATTCore][INFO] Test structure building done
+[18:48:55][NATTCore][INFO] Start test executing ...
+[18:48:55][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[18:48:55][NATTCore][INFO] Starts execution on the root keyword  ...
+[18:48:55][MessageBuffer][INFO] Message buffer created for module with name: server-1
+[18:48:55][SMTPEmailServer][INFO] (server-1) SMTP Email Server is listening on port: 9999
+[18:48:55][TestSuiteKw][INFO] Test case 'Test odeslání emailu' starts executing now
+[18:48:55][MessageBuffer][INFO] Message buffer created for module with name: default
+[18:48:55][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1 'Text Message'
+[18:48:55][ProcessManager][INFO] New PID (29348) added to file
+[18:48:55][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[18:48:55][MessageBuffer][INFO] Message added to buffer [ Mod: server-1 | Tag: Subject1 ] Content: 'Text Message'
+[18:48:55][WaitUntilKw][INFO] Action triggered from module 'server-1'
+[18:48:55][NATTContext][INFO] Data has been stored in to the variable 'server-1-action-msg'. Data value: Text Message
+[18:48:55][WaitUntilKw][INFO] Action was invoked. Elapsed time: 166 ms
+[18:48:55][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 1
+[18:48:55][WaitKw][INFO] Waiting: 500 ms
+[18:48:55][ProcessManager][INFO] PID (29348) removed from file
+[18:48:55][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[18:48:56][TestSuiteKw][INFO] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test odeslání emailu' passed
+[18:48:56][MessageBuffer][INFO] Message buffer cleared
+[18:48:56][TestSuiteKw][INFO] Test case 'Test obsahu emailu 1' starts executing now
+[18:48:56][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1 'Text Message'
+[18:48:56][ProcessManager][INFO] New PID (19528) added to file
+[18:48:56][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[18:48:56][MessageBuffer][INFO] Message added to buffer [ Mod: server-1 | Tag: Subject1 ] Content: 'Text Message'
+[18:48:56][WaitUntilKw][INFO] Action triggered from module 'server-1'
+[18:48:56][NATTContext][INFO] Data has been stored in to the variable 'server-1-action-msg'. Data value: Text Message
+[18:48:56][WaitUntilKw][INFO] Action was invoked. Elapsed time: 122 ms
+[18:48:56][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: Text Message
+[18:48:56][WaitKw][INFO] Waiting: 500 ms
+[18:48:56][ProcessManager][INFO] PID (19528) removed from file
+[18:48:56][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[18:48:57][TestSuiteKw][INFO] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test obsahu emailu 1' passed
+[18:48:57][MessageBuffer][INFO] Message buffer cleared
+[18:48:58][TestSuiteKw][INFO] Test case 'Test obsahu emailu 2' starts executing now
+[18:48:58][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1111 'Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.'
+[18:48:58][ProcessManager][INFO] New PID (89908) added to file
+[18:48:58][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[18:48:58][MessageBuffer][INFO] Message added to buffer [ Mod: server-1 | Tag: Subject1111 ] Content: 'Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.'
+[18:48:58][WaitUntilKw][INFO] Action triggered from module 'server-1'
+[18:48:58][NATTContext][INFO] Data has been stored in to the variable 'server-1-action-msg'. Data value: Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+[18:48:58][WaitUntilKw][INFO] Action was invoked. Elapsed time: 124 ms
+[18:48:58][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+[18:48:58][WaitKw][INFO] Waiting: 500 ms
+[18:48:58][ProcessManager][INFO] PID (89908) removed from file
+[18:48:58][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[18:48:58][TestSuiteKw][INFO] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test obsahu emailu 2' passed
+[18:48:58][MessageBuffer][INFO] Message buffer cleared
+[18:48:59][TestSuiteKw][INFO] Test case 'Test odeslání neplatného emailu' starts executing now
+[18:48:59][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com
+[18:48:59][ProcessManager][INFO] New PID (17672) added to file
+[18:48:59][WaitKw][INFO] Waiting: 3000 ms
+[18:48:59][ProcessManager][INFO] PID (17672) removed from file
+[18:48:59][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[18:49:02][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 0
+[18:49:02][WaitKw][INFO] Waiting: 500 ms
+[18:49:02][TestSuiteKw][INFO] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test odeslání neplatného emailu' passed
+[18:49:03][MessageBuffer][INFO] Message buffer cleared
+[18:49:03][MessageBuffer][INFO] Message buffer cleared
+[18:49:03][MessageBuffer][INFO] Message buffer cleared
+[18:49:03][SMTPEmailServer][INFO] (server-1) SMTP email server [server-1] terminated
+[18:49:03][NATTCore][INFO] Test executing finished
+[18:49:03][NATTCore][INFO] Start generating test report
+[18:49:03][TestReportGenerator][INFO] Report saved to file
+[18:49:03][NATTCore][INFO] All test cases passed.
+[18:49:03][NATTCore][INFO] Final score: 4,000000
+[18:49:03][NATTCore][INFO] Testing done. Leaving status: PASSED
